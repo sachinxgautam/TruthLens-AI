@@ -1,0 +1,41 @@
+{
+  "total_rows": 44898,
+  "class_distribution": {
+    "REAL (1)": 21417,
+    "FAKE (0)": 23481
+  },
+  "missing_values": {
+    "title": 0,
+    "text": 0,
+    "subject": 0,
+    "date": 0,
+    "label": 0,
+    "class_name": 0
+  },
+  "empty_text_rows": 631,
+  "duplicate_articles_normalized": 6067,
+  "subject_distribution": {
+    "FAKE | Government News": 1570,
+    "FAKE | Middle-east": 778,
+    "FAKE | News": 9050,
+    "FAKE | US_News": 783,
+    "FAKE | left-news": 4459,
+    "FAKE | politics": 6841,
+    "REAL | politicsNews": 11272,
+    "REAL | worldnews": 10145
+  },
+  "article_word_count": {
+    "overall_mean": 417.74,
+    "overall_median": 375.0,
+    "real_mean": 395.59,
+    "fake_mean": 437.93,
+    "real_median": 369.0,
+    "fake_median": 378.0
+  },
+  "source_leakage_audit": {
+    "reuters_mentions_real_pct": 99.82,
+    "reuters_mentions_fake_pct": 1.31,
+    "reuters_dateline_real_pct": 84.66,
+    "reuters_dateline_fake_pct": 0.0
+  }
+}

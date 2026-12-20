@@ -1,0 +1,26 @@
+[
+  {
+    "name": "ISOT Test Sample \u2014 REAL #1 (politicsNews)",
+    "dataset_label": "REAL",
+    "subject": "politicsNews",
+    "text": "U.S. Congressman asks DoD to investigate TransDigm's practices. (Reuters) - U.S. Congressman Ro Khanna asked the Department of Defense for an investigation into the business practices of aircraft components supplier TransDigm Group Inc, sending the company\u2019s shares down as much as 9.7 percent on Tuesday. In a letter dated March 20 to Glenn Fine, the acting inspector general of the U.S. DoD, Khanna requested for a probe into the company \u201cfor potential waste, fraud and abuse in the defense industrial base\u201d. Khanna, who is a member of the House Armed Services Committee, wrote that recent reports indicate TransDigm may be operating as a \"hidden monopolist\" and more information must be made available to the public on the company's business practices. (bit.ly/2njH3vI) Short-seller Citron Research had issued a critical report on TransDigm in January. Shares of the company which has fallen nearly 4.4 percent since the beginning of the year, touched a one-month low of $214.99 on Tuesday. TransDigm did not immediately respond to a request for comment"
+  },
+  {
+    "name": "ISOT Test Sample \u2014 REAL #2 (worldnews)",
+    "dataset_label": "REAL",
+    "subject": "worldnews",
+    "text": "London ambulance service sends hazardous area response team to station incident. LONDON (Reuters) - London s ambulance service said on Friday it had sent its hazardous area response team to an incident at a west London metro station after reports of a blast.  We have sent multiple resources to the scene including single responders in cars, ambulance crews, incident response officers and our hazardous area response team,  the London Ambulance Service said on Twitter.  Our initial priority is to assess the level and nature of injuries.   London s transport authority said it had extended a suspension of the underground line which runs through Parsons Green metro station in west London"
+  },
+  {
+    "name": "ISOT Test Sample \u2014 FAKE #1 (politics)",
+    "dataset_label": "FAKE",
+    "subject": "politics",
+    "text": "GOOD MORNING AMERICA Travels All The Way To Melania Trump\u2019s Homeland Of Slovenia To Trash Her [VIDEO]. The GMA reporter shows several  random  people on the streets of Sevnica, Slovenia a picture of Donald and Melania Trump and asks, Do you know who this is? Here are their responses: I have no idea. Oh yeah. That s Donald Trump s wife that is from Slovenia. I don t particularly like Donald Trump, because she s also ashamed from being from Slovenia. Oh it looks like to be the new American President, so that would be his quasi-English speaking wife. I don t like this Trump Melania, she s there because she was searching for really better life. So that s why she found a husband. We are small nation, so everyone who succeeded in the world is a story of success. She s a bad ad for Slovenia. She talks like, I don t know, like she doesn t like us anymore. I don t know, she s more for Hollywood than for the White House"
+  },
+  {
+    "name": "ISOT Test Sample \u2014 FAKE #2 (politics)",
+    "dataset_label": "FAKE",
+    "subject": "politics",
+    "text": "KID ROCK GOES OFF On Colin Kaepernick, Obamacare and Deadbeat Dads\u2026Asks \u201cAlmighty Jesus\u201d To \u201cGive us strength to fight\u201d\u2026\u201dBecause like it or not, Hillary LOST and your President Is Donald Mother-F***king Trump!\u201d During MI Concert. Kid Rock hasn t officially announced his run for US Senate, but every day he comes increasingly closer. During a concert in Grand Rapids, MI, Kid Rock took time to get very political, as he addressed some serious issues that he is clearly passionate about.Kid Rock started out by addressing his Grand Rapids, MI audience:  What s going on in the world today? It seems the government wants to give everyone health insurance but wants us all to pay. And to be very frank, I don t really don t have a problem with that, because God has blessed me, and made my pockets fat.  But redistribution of wealth seems more like their plan. And I don t believe that you should say sacrifice, do things by the book and then take care of some deadbeat, milking the system, lazy ass motherf -. Rock went on to address single moms who keep having kids to get more welfare. His most passionate statement was against deadbeat dads who refuse to be a  man  and raise their children. Rock has a little experience in that area, as he raised his black son as a single father. His son attended a private rural Catholic school and graduated from college. Robert James Ritchie, Jr. is married, and in 2015, he and his wife gave Rock his first grandchild, Skye Noelle.Lastly, Robert Ritchie aka Kid Rock took on the left who have been attacking him for criticizing Colin Kaepernick for taking a knee during the national anthem. He put the left on notice that he won t be sitting back and allowing them to label him a  racist  or a  Nazi. Here s the uncut (shortened) version: ***Language warning**"
+  }
+]

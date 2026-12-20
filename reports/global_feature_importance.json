@@ -1,0 +1,150 @@
+{
+  "top_real_terms": [
+    {
+      "term": "said",
+      "coefficient": 13.9953
+    },
+    {
+      "term": "president donald",
+      "coefficient": 6.3577
+    },
+    {
+      "term": "wednesday",
+      "coefficient": 5.6291
+    },
+    {
+      "term": "tuesday",
+      "coefficient": 5.3048
+    },
+    {
+      "term": "thursday",
+      "coefficient": 4.9904
+    },
+    {
+      "term": "friday",
+      "coefficient": 4.4979
+    },
+    {
+      "term": "monday",
+      "coefficient": 4.3124
+    },
+    {
+      "term": "nov",
+      "coefficient": 3.9925
+    },
+    {
+      "term": "minister",
+      "coefficient": 3.842
+    },
+    {
+      "term": "said statement",
+      "coefficient": 3.7674
+    },
+    {
+      "term": "representative",
+      "coefficient": 3.7511
+    },
+    {
+      "term": "spokesman",
+      "coefficient": 3.5321
+    },
+    {
+      "term": "president barack",
+      "coefficient": 3.3266
+    },
+    {
+      "term": "presidential",
+      "coefficient": 3.2879
+    },
+    {
+      "term": "told",
+      "coefficient": 3.2081
+    },
+    {
+      "term": "democratic",
+      "coefficient": 3.1579
+    },
+    {
+      "term": "republican",
+      "coefficient": 3.0389
+    },
+    {
+      "term": "told reporter",
+      "coefficient": 2.9606
+    }
+  ],
+  "top_fake_terms": [
+    {
+      "term": "video",
+      "coefficient": -11.7563
+    },
+    {
+      "term": "via",
+      "coefficient": -11.5941
+    },
+    {
+      "term": "read",
+      "coefficient": -7.2625
+    },
+    {
+      "term": "featured image",
+      "coefficient": -6.491
+    },
+    {
+      "term": "featured",
+      "coefficient": -6.4556
+    },
+    {
+      "term": "image",
+      "coefficient": -6.217
+    },
+    {
+      "term": "gop",
+      "coefficient": -6.0118
+    },
+    {
+      "term": "president trump",
+      "coefficient": -5.6934
+    },
+    {
+      "term": "image via",
+      "coefficient": -5.4819
+    },
+    {
+      "term": "obama",
+      "coefficient": -5.4387
+    },
+    {
+      "term": "watch",
+      "coefficient": -5.1915
+    },
+    {
+      "term": "america",
+      "coefficient": -4.77
+    },
+    {
+      "term": "even",
+      "coefficient": -4.7224
+    },
+    {
+      "term": "hillary",
+      "coefficient": -4.6096
+    },
+    {
+      "term": "american",
+      "coefficient": -4.2528
+    },
+    {
+      "term": "mr",
+      "coefficient": -4.1237
+    },
+    {
+      "term": "breaking",
+      "coefficient": -4.0694
+    },
+    {
+      "term": "like",
+      "coefficient": -4.0272
+    }
+  ]
+}

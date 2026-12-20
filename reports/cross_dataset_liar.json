@@ -1,0 +1,205 @@
+{
+  "available": true,
+  "evaluations": {
+    "liar_test_strict_excl_half_true": {
+      "num_samples": 1016,
+      "class_balance": {
+        "REAL (1)": 460,
+        "FAKE (0)": 556
+      },
+      "avg_word_count": 17.89,
+      "logistic_regression": {
+        "accuracy": 0.5177,
+        "precision": 0.4586,
+        "recall": 0.3609,
+        "f1_score": 0.4039,
+        "macro_f1": 0.4995,
+        "confusion_matrix": [
+          [
+            360,
+            196
+          ],
+          [
+            294,
+            166
+          ]
+        ],
+        "classification_report": {
+          "FAKE (0)": {
+            "precision": 0.5504587155963303,
+            "recall": 0.6474820143884892,
+            "f1-score": 0.5950413223140496,
+            "support": 556.0
+          },
+          "REAL (1)": {
+            "precision": 0.4585635359116022,
+            "recall": 0.36086956521739133,
+            "f1-score": 0.40389294403892945,
+            "support": 460.0
+          },
+          "accuracy": 0.5177165354330708,
+          "macro avg": {
+            "precision": 0.5045111257539663,
+            "recall": 0.5041757898029402,
+            "f1-score": 0.4994671331764895,
+            "support": 1016.0
+          },
+          "weighted avg": {
+            "precision": 0.5088526303060006,
+            "recall": 0.5177165354330708,
+            "f1-score": 0.5084977652209833,
+            "support": 1016.0
+          }
+        },
+        "classification_report_text": "              precision    recall  f1-score   support\n\n    FAKE (0)       0.55      0.65      0.60       556\n    REAL (1)       0.46      0.36      0.40       460\n\n    accuracy                           0.52      1016\n   macro avg       0.50      0.50      0.50      1016\nweighted avg       0.51      0.52      0.51      1016\n",
+        "roc_auc": 0.5269
+      },
+      "multinomial_nb": {
+        "accuracy": 0.5069,
+        "precision": 0.4588,
+        "recall": 0.4957,
+        "f1_score": 0.4765,
+        "macro_f1": 0.5052,
+        "confusion_matrix": [
+          [
+            287,
+            269
+          ],
+          [
+            232,
+            228
+          ]
+        ],
+        "classification_report": {
+          "FAKE (0)": {
+            "precision": 0.5529865125240848,
+            "recall": 0.5161870503597122,
+            "f1-score": 0.533953488372093,
+            "support": 556.0
+          },
+          "REAL (1)": {
+            "precision": 0.45875251509054327,
+            "recall": 0.4956521739130435,
+            "f1-score": 0.47648902821316613,
+            "support": 460.0
+          },
+          "accuracy": 0.5068897637795275,
+          "macro avg": {
+            "precision": 0.505869513807314,
+            "recall": 0.5059196121363778,
+            "f1-score": 0.5052212582926295,
+            "support": 1016.0
+          },
+          "weighted avg": {
+            "precision": 0.510321513686064,
+            "recall": 0.5068897637795275,
+            "f1-score": 0.5079361146780906,
+            "support": 1016.0
+          }
+        },
+        "classification_report_text": "              precision    recall  f1-score   support\n\n    FAKE (0)       0.55      0.52      0.53       556\n    REAL (1)       0.46      0.50      0.48       460\n\n    accuracy                           0.51      1016\n   macro avg       0.51      0.51      0.51      1016\nweighted avg       0.51      0.51      0.51      1016\n",
+        "roc_auc": 0.5234
+      }
+    },
+    "liar_test_inclusive_half_true_as_fake": {
+      "num_samples": 1283,
+      "class_balance": {
+        "REAL (1)": 460,
+        "FAKE (0)": 823
+      },
+      "avg_word_count": 17.97,
+      "logistic_regression": {
+        "accuracy": 0.5308,
+        "precision": 0.3502,
+        "recall": 0.3609,
+        "f1_score": 0.3555,
+        "macro_f1": 0.4933,
+        "confusion_matrix": [
+          [
+            515,
+            308
+          ],
+          [
+            294,
+            166
+          ]
+        ],
+        "classification_report": {
+          "FAKE (0)": {
+            "precision": 0.6365883807169345,
+            "recall": 0.6257594167679222,
+            "f1-score": 0.6311274509803921,
+            "support": 823.0
+          },
+          "REAL (1)": {
+            "precision": 0.350210970464135,
+            "recall": 0.36086956521739133,
+            "f1-score": 0.3554603854389722,
+            "support": 460.0
+          },
+          "accuracy": 0.5307872174590803,
+          "macro avg": {
+            "precision": 0.49339967559053477,
+            "recall": 0.4933144909926568,
+            "f1-score": 0.49329391820968216,
+            "support": 1283.0
+          },
+          "weighted avg": {
+            "precision": 0.5339121463316752,
+            "recall": 0.5307872174590803,
+            "f1-score": 0.5322912466553312,
+            "support": 1283.0
+          }
+        },
+        "classification_report_text": "              precision    recall  f1-score   support\n\n    FAKE (0)       0.64      0.63      0.63       823\n    REAL (1)       0.35      0.36      0.36       460\n\n    accuracy                           0.53      1283\n   macro avg       0.49      0.49      0.49      1283\nweighted avg       0.53      0.53      0.53      1283\n",
+        "roc_auc": 0.5076
+      },
+      "multinomial_nb": {
+        "accuracy": 0.5066,
+        "precision": 0.3625,
+        "recall": 0.4957,
+        "f1_score": 0.4187,
+        "macro_f1": 0.4951,
+        "confusion_matrix": [
+          [
+            422,
+            401
+          ],
+          [
+            232,
+            228
+          ]
+        ],
+        "classification_report": {
+          "FAKE (0)": {
+            "precision": 0.6452599388379205,
+            "recall": 0.5127582017010935,
+            "f1-score": 0.5714285714285714,
+            "support": 823.0
+          },
+          "REAL (1)": {
+            "precision": 0.3624801271860095,
+            "recall": 0.4956521739130435,
+            "f1-score": 0.418732782369146,
+            "support": 460.0
+          },
+          "accuracy": 0.5066250974279034,
+          "macro avg": {
+            "precision": 0.503870033011965,
+            "recall": 0.5042051878070686,
+            "f1-score": 0.4950806768988587,
+            "support": 1283.0
+          },
+          "weighted avg": {
+            "precision": 0.5438735683313897,
+            "recall": 0.5066250974279034,
+            "f1-score": 0.5166818348990814,
+            "support": 1283.0
+          }
+        },
+        "classification_report_text": "              precision    recall  f1-score   support\n\n    FAKE (0)       0.65      0.51      0.57       823\n    REAL (1)       0.36      0.50      0.42       460\n\n    accuracy                           0.51      1283\n   macro avg       0.50      0.50      0.50      1283\nweighted avg       0.54      0.51      0.52      1283\n",
+        "roc_auc": 0.5126
+      }
+    }
+  }
+}

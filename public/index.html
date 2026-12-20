@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TruthLens AI — Verify Before You Believe</title>
+  <meta name="description" content="Verify news URLs and headlines against credible, independent reporting." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="brand-row">
+      <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M16 2.5L27 7V15.2C27 22.1 22.3 28.2 16 30C9.7 28.2 5 22.1 5 15.2V7L16 2.5Z" fill="#0F172A" stroke="#22D3EE" stroke-width="2" />
+        <circle cx="15.2" cy="15" r="4.5" stroke="#22D3EE" stroke-width="2" />
+        <path d="M18.6 18.4L21.5 21.3" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" />
+      </svg>
+      <span class="brand-name">TruthLens AI</span>
+      <span class="brand-tag">Source-Verified</span>
+    </header>
+
+    <section class="landing-hero">
+      <h1 class="landing-title">Verify Before You <span class="landing-accent">Believe.</span></h1>
+      <p class="landing-subtitle">
+        Paste a news article URL or enter a news headline to cross-check claims against independent reporting from credible news publishers.
+      </p>
+    </section>
+
+    <div class="mode-switch" role="tablist" aria-label="Verification Method">
+      <button
+        type="button"
+        id="tab-url"
+        class="mode-btn is-active"
+        role="tab"
+        aria-selected="true"
+        data-mode="url"
+      >
+        Verify Using News URL
+      </button>
+      <button
+        type="button"
+        id="tab-headline"
+        class="mode-btn"
+        role="tab"
+        aria-selected="false"
+        data-mode="headline"
+      >
+        Verify Using News Headline
+      </button>
+    </div>
+
+    <form id="verify-form" class="verify-form" novalidate>
+      <div id="url-panel" class="input-panel">
+        <label for="news-url-input" class="sr-only">News Article URL</label>
+        <input
+          type="url"
+          id="news-url-input"
+          class="text-input"
+          maxlength="2048"
+          autocomplete="off"
+          placeholder="Paste a news article URL (e.g., https://www.bbc.com/news/articles/...)"
+        />
+        <button type="submit" id="verify-url-btn" class="primary-btn">Verify News</button>
+      </div>
+
+      <div id="headline-panel" class="input-panel is-hidden">
+        <label for="news-headline-input" class="input-label">Enter news headline</label>
+        <input
+          type="text"
+          id="news-headline-input"
+          class="text-input"
+          maxlength="600"
+          autocomplete="off"
+          placeholder="Enter news headline (e.g., Chandrayaan-3 successfully lands on the Moon)"
+        />
+        <button type="submit" id="verify-headline-btn" class="primary-btn">Search &amp; Verify News</button>
+      </div>
+    </form>
+
+    <div id="loading-panel" class="loading-panel is-hidden" aria-live="polite">
+      <div class="loading-bar"><div class="loading-bar-inner"></div></div>
+      <p id="loading-text" class="loading-text">Searching credible independent publishers...</p>
+    </div>
+
+    <div id="status-banner" class="alert-banner is-hidden" role="status" aria-live="polite"></div>
+
+    <section id="manual-fallback-panel" class="fallback-panel is-hidden">
+      <div id="fallback-warning" class="alert-banner alert-warning"></div>
+      <form id="fallback-form" novalidate>
+        <label for="fallback-article-text" class="input-label">Paste Article Text</label>
+        <textarea
+          id="fallback-article-text"
+          class="text-area"
+          rows="7"
+          maxlength="50000"
+          placeholder="Paste the article headline and body text here..."
+        ></textarea>
+        <button type="submit" id="verify-pasted-btn" class="primary-btn">Verify Pasted Text</button>
+      </form>
+    </section>
+
+    <section id="results-section" class="results-section is-hidden" aria-live="polite">
+      <div id="restricted-notice" class="alert-banner alert-info is-hidden">
+        Direct page access was restricted by the publisher, so TruthLens AI automatically verified this story against trusted independent news sources.
+      </div>
+
+      <article id="verdict-card" class="verdict-card">
+        <div class="verdict-kicker">Verification Result</div>
+        <h2 id="verdict-heading" class="verdict-heading"></h2>
+        <p id="verdict-explanation" class="verdict-explanation"></p>
+      </article>
+
+      <div class="ev-grid">
+        <div class="ev-box">
+          <div class="ev-label">Total Sources Found</div>
+          <div id="count-total" class="ev-value ev-slate">0</div>
+        </div>
+        <div class="ev-box">
+          <div class="ev-label">Independent Supporting</div>
+          <div id="count-supporting" class="ev-value ev-green">0</div>
+        </div>
+        <div class="ev-box">
+          <div class="ev-label">Independent Contradicting</div>
+          <div id="count-contradicting" class="ev-value ev-red">0</div>
+        </div>
+        <div class="ev-box">
+          <div class="ev-label">Excluded (Irrelevant / Duplicates)</div>
+          <div id="count-excluded" class="ev-value ev-muted">0</div>
+        </div>
+      </div>
+
+      <h3 class="section-title">Verified Using These News Sources</h3>
+      <div id="no-sources-note" class="alert-banner alert-info is-hidden">
+        No trusted news publisher provided sufficient reporting to confirm or disprove this claim.
+      </div>
+      <div id="sources-list" class="sources-list"></div>
+    </section>
+  </main>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

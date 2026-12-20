@@ -1,0 +1,17 @@
+# TruthLens AI — Local Streamlit UI, Testing & Legacy Offline ML Dependencies
+-r requirements.txt
+
+streamlit>=1.39.0,<2.0.0
+pytest>=8.3.0
+
+# Core Data, Visualization & Explainable ML Research Pipeline
+numpy>=1.26.0,<3.0.0
+pandas>=2.2.0,<3.0.0
+scikit-learn>=1.5.0,<2.0.0
+nltk>=3.9.0,<4.0.0
+lime>=0.2.0.1
+joblib>=1.4.0,<2.0.0
+matplotlib>=3.9.0,<4.0.0
+seaborn>=0.13.0,<1.0.0
+jupyter>=1.1.0
+ipykernel>=6.29.0

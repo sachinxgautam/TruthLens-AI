@@ -1,0 +1,131 @@
+{
+  "project": "TruthLens AI",
+  "trained_at_utc": "2026-12-18T13:27:50.940745+00:00",
+  "random_seed": 42,
+  "dataset": "ISOT Fake News Dataset (deduplicated & source-tag stripped)",
+  "preprocessing_stats": {
+    "initial_rows": 44898,
+    "missing_or_empty_dropped": 0,
+    "duplicates_removed": 6063,
+    "empty_after_cleaning_dropped": 0,
+    "final_rows": 38826
+  },
+  "train_samples": 31060,
+  "test_samples": 7766,
+  "tfidf_vocabulary_size": 30000,
+  "tfidf_params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 30000,
+    "min_df": 3,
+    "max_df": 0.95,
+    "sublinear_tf": true
+  },
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.9831,
+      "precision": 0.9787,
+      "recall": 0.9902,
+      "f1_score": 0.9844,
+      "macro_f1": 0.983,
+      "confusion_matrix": [
+        [
+          3490,
+          90
+        ],
+        [
+          41,
+          4145
+        ]
+      ],
+      "classification_report": {
+        "FAKE (0)": {
+          "precision": 0.9883885584820165,
+          "recall": 0.9748603351955307,
+          "f1-score": 0.9815778371537055,
+          "support": 3580.0
+        },
+        "REAL (1)": {
+          "precision": 0.9787485242030697,
+          "recall": 0.9902054467271859,
+          "f1-score": 0.9844436527728299,
+          "support": 4186.0
+        },
+        "accuracy": 0.983131599278908,
+        "macro avg": {
+          "precision": 0.983568541342543,
+          "recall": 0.9825328909613583,
+          "f1-score": 0.9830107449632677,
+          "support": 7766.0
+        },
+        "weighted avg": {
+          "precision": 0.9831924236002663,
+          "recall": 0.983131599278908,
+          "f1-score": 0.9831225582690357,
+          "support": 7766.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n    FAKE (0)       0.99      0.97      0.98      3580\n    REAL (1)       0.98      0.99      0.98      4186\n\n    accuracy                           0.98      7766\n   macro avg       0.98      0.98      0.98      7766\nweighted avg       0.98      0.98      0.98      7766\n",
+      "roc_auc": 0.9986,
+      "cv_5fold_f1_mean": 0.9851,
+      "cv_5fold_f1_std": 0.0015
+    },
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.9517,
+      "precision": 0.9582,
+      "recall": 0.952,
+      "f1_score": 0.9551,
+      "macro_f1": 0.9514,
+      "confusion_matrix": [
+        [
+          3406,
+          174
+        ],
+        [
+          201,
+          3985
+        ]
+      ],
+      "classification_report": {
+        "FAKE (0)": {
+          "precision": 0.9442750207929027,
+          "recall": 0.9513966480446927,
+          "f1-score": 0.9478224572144149,
+          "support": 3580.0
+        },
+        "REAL (1)": {
+          "precision": 0.9581630199567204,
+          "recall": 0.9519827998088868,
+          "f1-score": 0.9550629119233074,
+          "support": 4186.0
+        },
+        "accuracy": 0.9517125933556528,
+        "macro avg": {
+          "precision": 0.9512190203748115,
+          "recall": 0.9516897239267897,
+          "f1-score": 0.9514426845688612,
+          "support": 7766.0
+        },
+        "weighted avg": {
+          "precision": 0.9517608776689961,
+          "recall": 0.9517125933556528,
+          "f1-score": 0.9517251797757623,
+          "support": 7766.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n    FAKE (0)       0.94      0.95      0.95      3580\n    REAL (1)       0.96      0.95      0.96      4186\n\n    accuracy                           0.95      7766\n   macro avg       0.95      0.95      0.95      7766\nweighted avg       0.95      0.95      0.95      7766\n",
+      "roc_auc": 0.9886,
+      "cv_5fold_f1_mean": 0.9568,
+      "cv_5fold_f1_std": 0.003
+    }
+  },
+  "source_leakage_ablation": {
+    "lr_accuracy_without_source_removal": 0.9896,
+    "lr_accuracy_with_source_removal": 0.9831,
+    "reuters_coef_when_uncleaned": 19.6245,
+    "reuters_in_cleaned_vocab": false
+  },
+  "cross_dataset_liar_available": true
+}

@@ -1,0 +1,442 @@
+{
+  "total_test_samples": 7766,
+  "total_errors": 131,
+  "error_rate": 0.0169,
+  "false_positives_fake_as_real": 90,
+  "false_negatives_real_as_fake": 41,
+  "top_error_tag_counts_in_sample": {
+    "emphatic_or_sensational_punctuation": 25,
+    "subject:politics": 14,
+    "social_or_multimedia_reference": 7,
+    "subject:worldnews": 2,
+    "opinion_or_editorial_style": 7,
+    "subject:US_News": 2,
+    "older_news_or_historical_date": 6,
+    "subject:politicsNews": 3,
+    "subject:Government News": 4,
+    "satire_or_parody_cues": 1
+  },
+  "high_confidence_examples": [
+    {
+      "rank": 1,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.9726,
+      "prob_real": 0.9726,
+      "subject": "politics",
+      "word_count": 292,
+      "tags": [
+        "emphatic_or_sensational_punctuation",
+        "subject:politics"
+      ],
+      "title": "FORD\u2019S NEW CEO SNUBS President Trump\u2026Will Build Focus In China\u2026Export To U.S.",
+      "snippet": "FORD\u2019S NEW CEO SNUBS President Trump\u2026Will Build Focus In China\u2026Export To U.S.. Ford will export the next-generation Focus compact car from China to North America in 2019, rather than from Mexico as earlier planned, saving the company $500 million, a top executive said on Tuesday.It is the first major manufacturing investment decision made by new Chief Executive Officer Jim Hackett, who succeeded Mark Fields in late May.Discussion about the small-"
+    },
+    {
+      "rank": 2,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.9379,
+      "prob_real": 0.9379,
+      "subject": "politics",
+      "word_count": 1132,
+      "tags": [
+        "social_or_multimedia_reference",
+        "emphatic_or_sensational_punctuation",
+        "subject:politics"
+      ],
+      "title": "EXPERT CLAIMS N. KOREA\u2019S SECOND MISSILE Test Demonstrates They Now Have Ability To Hit 3 Major Cities On U.S. Mainland",
+      "snippet": "EXPERT CLAIMS N. KOREA\u2019S SECOND MISSILE Test Demonstrates They Now Have Ability To Hit 3 Major Cities On U.S. Mainland. When asked if a pre-emptive military strike is a possibility, as reported last week by NBC News, Trump wouldn t elaborate. I don t want to telegraph what I m doing or what I m thinking. I m not like other administrations, where they say we re going to do this in four weeks,  Trump told Fox s Ainsley Earhardt It doesn t work that"
+    },
+    {
+      "rank": 3,
+      "actual": "REAL",
+      "predicted": "FAKE",
+      "error_type": "False Negative (Actual REAL -> Pred FAKE)",
+      "confidence": 0.9154,
+      "prob_real": 0.0846,
+      "subject": "worldnews",
+      "word_count": 534,
+      "tags": [
+        "emphatic_or_sensational_punctuation",
+        "subject:worldnews"
+      ],
+      "title": "A Picture and its Story: Reaching out to rescue a Rohingya woman",
+      "snippet": "A Picture and its Story: Reaching out to rescue a Rohingya woman. PALONG KHALI, Bangladesh (Reuters) - Hannah McKay was on her first foreign assignment, just three months after joining Reuters, photographing Rohingya Muslims in refugee camps in Bangladesh. Then she and other photographers heard around 5,000 more people were heading to the area, trying to find their way across the border from neighbouring Myanmar. Here is her account of what happe"
+    },
+    {
+      "rank": 4,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.9038,
+      "prob_real": 0.9038,
+      "subject": "politics",
+      "word_count": 289,
+      "tags": [
+        "emphatic_or_sensational_punctuation",
+        "subject:politics"
+      ],
+      "title": "BREAKING: US Appeals Court Deals Obama\u2019s Executive Amnesty Huge Blow",
+      "snippet": "BREAKING: US Appeals Court Deals Obama\u2019s Executive Amnesty Huge Blow. How many times will our lawless president plead his unconstitutional positions before our Supreme Court? For a Constitutional lawyer, Obama sure does have a difficult time understanding how our laws work President Barack Obama s executive action to shield millions of undocumented immigrants from deportation suffered a legal setback on Monday with an appeal to the Supreme Court "
+    },
+    {
+      "rank": 5,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.9037,
+      "prob_real": 0.9037,
+      "subject": "politics",
+      "word_count": 196,
+      "tags": [
+        "social_or_multimedia_reference",
+        "emphatic_or_sensational_punctuation",
+        "subject:politics"
+      ],
+      "title": "BREAKING: Activist Appeals Court Rules Against Trump\u2026Trump Comes Out Swinging\u2026Tweets Awesome Reply",
+      "snippet": "BREAKING: Activist Appeals Court Rules Against Trump\u2026Trump Comes Out Swinging\u2026Tweets Awesome Reply. A federal appeals court ruled that the U.S. will remain open to refugees and visa holders from seven Muslim-majority countries, rejecting a bid by the Trump administration to reinstate a travel ban in the name of national security.The San Francisco-based appeals court on Thursday spurned the government s request to close the doors after days of pub"
+    },
+    {
+      "rank": 6,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.896,
+      "prob_real": 0.896,
+      "subject": "US_News",
+      "word_count": 1066,
+      "tags": [
+        "opinion_or_editorial_style",
+        "social_or_multimedia_reference",
+        "emphatic_or_sensational_punctuation",
+        "subject:US_News"
+      ],
+      "title": "NORTH KOREA: Trump\u2019s Recklessness Could Trigger All-Out Conflict on Korean Peninsula",
+      "snippet": "NORTH KOREA: Trump\u2019s Recklessness Could Trigger All-Out Conflict on Korean Peninsula. 21st Century Wire says Washington s muscle flexing seems to have taken on a life of its own as the shadow of US neocolonialism falls over much of the world with increasing intensity. In Syria, the US is lashing out, lawlessly, at the bastion of resistance that has been denying its objectives for almost seven years. Now, the US secretary of State, Rex Tillerson h"
+    },
+    {
+      "rank": 7,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.8703,
+      "prob_real": 0.8703,
+      "subject": "politics",
+      "word_count": 514,
+      "tags": [
+        "emphatic_or_sensational_punctuation",
+        "subject:politics"
+      ],
+      "title": "BREAKING: GEN MICHAEL FLYNN RESIGNS After Close Friend Steve Bannon Reportedly Offered These 4 Words Of Advice",
+      "snippet": "BREAKING: GEN MICHAEL FLYNN RESIGNS After Close Friend Steve Bannon Reportedly Offered These 4 Words Of Advice. Michael Flynn resigned as President Donald Trump s national security adviser Monday night, amid a growing scandal over his contacts with Russian officials.The White House announced the resignation after days of uncertainty about Flynn s fate after reports that he d obfuscated the details of his conversations with Russian officials to Vi"
+    },
+    {
+      "rank": 8,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.8617,
+      "prob_real": 0.8617,
+      "subject": "politics",
+      "word_count": 229,
+      "tags": [
+        "emphatic_or_sensational_punctuation",
+        "subject:politics"
+      ],
+      "title": "ANGELA MERKEL Running For Re-Election Makes Stunning Announcement To BAN BURKAS, After Flooding Nation With 2 Million (Mostly Muslim) Migrants",
+      "snippet": "ANGELA MERKEL Running For Re-Election Makes Stunning Announcement To BAN BURKAS, After Flooding Nation With 2 Million (Mostly Muslim) Migrants. ANGELA Merkel today completed an astonishing U-turn as she formally endorsed a full burka ban following a backlash over her open-door migration policies.The German chancellor made the comments at a Christian Democratic Union (CDU) conference having recently declared she will seek re-election.She told the "
+    },
+    {
+      "rank": 9,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.859,
+      "prob_real": 0.859,
+      "subject": "politics",
+      "word_count": 435,
+      "tags": [
+        "older_news_or_historical_date",
+        "emphatic_or_sensational_punctuation",
+        "subject:politics"
+      ],
+      "title": "ICELAND\u2019S STUNNING ELECTION OF ANTI-ESTABLISHMENT Political Novice Should Have Hillary Shaking In Her Pants Suit",
+      "snippet": "ICELAND\u2019S STUNNING ELECTION OF ANTI-ESTABLISHMENT Political Novice Should Have Hillary Shaking In Her Pants Suit. The anti-establishment tide is rolling across Europe. You really can t blame the citizens for being furious at their leaders for allowing the invasion of Muslim immigrants into their hometowns and major cities. If this sentiment catches fire in America this summer, it will not likely bode well for Crooked Hillary at the polls in Novem"
+    },
+    {
+      "rank": 10,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.8514,
+      "prob_real": 0.8514,
+      "subject": "politics",
+      "word_count": 311,
+      "tags": [
+        "older_news_or_historical_date",
+        "emphatic_or_sensational_punctuation",
+        "subject:politics"
+      ],
+      "title": "Why John McCain Will Never Vote to Repeal and Replace Obamacare",
+      "snippet": "Why John McCain Will Never Vote to Repeal and Replace Obamacare. It s all about the money isn t that the way it is with these RINO politicians who ve sold out the American people to big business? Well, John McCain is no different and should be taken to the woodshed one final time for his role in repeatedly destroying any hope we have of getting rid of Obamacare.BEWARE THE CHAMBER OF COMMERCE The U.S. Chamber of Commerce has paid millions to the G"
+    },
+    {
+      "rank": 11,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.8486,
+      "prob_real": 0.8486,
+      "subject": "politics",
+      "word_count": 783,
+      "tags": [
+        "emphatic_or_sensational_punctuation",
+        "subject:politics"
+      ],
+      "title": "MICHELLE, SASHA AND MALIA Will Join Barack On Trip To Communist Cuba\u2026Why Not, It\u2019s Only The Taxpayer\u2019s Money",
+      "snippet": "MICHELLE, SASHA AND MALIA Will Join Barack On Trip To Communist Cuba\u2026Why Not, It\u2019s Only The Taxpayer\u2019s Money. The Obama s just added millions onto the taxpayer s tab for the trip to Cuba that Barack was going on until they just announced the entire family will tag along The Obamas have been famous for their lavish spending on trips and have racked up a big bill that the taxpayers are on the hook for. We know that they pay for some of the travel B"
+    },
+    {
+      "rank": 12,
+      "actual": "REAL",
+      "predicted": "FAKE",
+      "error_type": "False Negative (Actual REAL -> Pred FAKE)",
+      "confidence": 0.8481,
+      "prob_real": 0.1519,
+      "subject": "politicsNews",
+      "word_count": 648,
+      "tags": [
+        "opinion_or_editorial_style",
+        "emphatic_or_sensational_punctuation",
+        "subject:politicsNews"
+      ],
+      "title": "Highlights from Reuters' exclusive interview with Donald Trump",
+      "snippet": "Highlights from Reuters' exclusive interview with Donald Trump. (Reuters) - Below are the highlights from Reuters\u2019 Oct. 25 exclusive interview with Republican presidential nominee Donald Trump.  \u201c(Hillary Clinton) has no plan for Syria. Look, with her you\u2019ll end up in World War Three. She doesn\u2019t know what she\u2019s doing, just like with Libya, just like with everything else she\u2019s done. So Syria now is no longer Syria. Syria is Russia and the new Ira"
+    },
+    {
+      "rank": 13,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.8447,
+      "prob_real": 0.8447,
+      "subject": "politics",
+      "word_count": 228,
+      "tags": [
+        "emphatic_or_sensational_punctuation",
+        "subject:politics"
+      ],
+      "title": "BREAKING: NORTH KOREA Detains American Student For \u201cHostile Act\u201d",
+      "snippet": "BREAKING: NORTH KOREA Detains American Student For \u201cHostile Act\u201d. Apparently it takes just one American student to destroy the unity in North Korea:North Korea has detained a U.S. university student, the third western citizen known to be held in the isolated state, for committing a  hostile act  and wanting to  destroy the country s unity , it said on Friday.and was detained at Pyongyang airport on Jan. 2 ahead of a flight back to China, said Gar"
+    },
+    {
+      "rank": 14,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.8416,
+      "prob_real": 0.8416,
+      "subject": "Government News",
+      "word_count": 230,
+      "tags": [
+        "opinion_or_editorial_style",
+        "emphatic_or_sensational_punctuation",
+        "subject:Government News"
+      ],
+      "title": "BREAKING: Putin Calls Out Obama For Arming And Training Recruits For ISIS",
+      "snippet": "BREAKING: Putin Calls Out Obama For Arming And Training Recruits For ISIS. How about America calls him out for arming ISIS with our tax dollars? Russian President Vladimir Putin on Sunday branded U.S. support for rebel forces in Syria as illegal and ineffective, saying U.S.-trained rebels were leaving to join Islamic State with weapons supplied by Washington.In an interview with U.S. networks recorded ahead of a meeting with U.S. President Barack"
+    },
+    {
+      "rank": 15,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.8403,
+      "prob_real": 0.8403,
+      "subject": "politics",
+      "word_count": 896,
+      "tags": [
+        "opinion_or_editorial_style",
+        "older_news_or_historical_date",
+        "emphatic_or_sensational_punctuation",
+        "subject:politics"
+      ],
+      "title": "2012: JUSTICE KENNEDY READ A SCATHING DISSENTING OPINION ON OBAMACARE\u2026Why He May Be The Vote That Saves Obamacare Today",
+      "snippet": "2012: JUSTICE KENNEDY READ A SCATHING DISSENTING OPINION ON OBAMACARE\u2026Why He May Be The Vote That Saves Obamacare Today. Whether federal spending legislation crosses the line from enticement to coercion is often difficult to determine, and courts should not conclude that legislation is unconstitutional on this ground unless the coercive nature of an offer is unmistakably clear. In this case, however, there can be no doubt.   Justices Scalia, Kenn"
+    },
+    {
+      "rank": 16,
+      "actual": "REAL",
+      "predicted": "FAKE",
+      "error_type": "False Negative (Actual REAL -> Pred FAKE)",
+      "confidence": 0.8368,
+      "prob_real": 0.1632,
+      "subject": "politicsNews",
+      "word_count": 529,
+      "tags": [
+        "older_news_or_historical_date",
+        "emphatic_or_sensational_punctuation",
+        "subject:politicsNews"
+      ],
+      "title": "Before the White House, Kennedy was a high-school prankster",
+      "snippet": "Before the White House, Kennedy was a high-school prankster. BOSTON (Reuters) - Years before he captained the torpedo boat PT-109, ran for office or set the United States on a path to put a man on the moon, President John F. Kennedy was a troublesome teen whose hijinks nearly got him kicked out of his prestigious boarding school. The scion of a wealthy Boston family, Kennedy spent his mid-teens at Connecticut\u2019s elite Choate Rosemary Hall, where h"
+    },
+    {
+      "rank": 17,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.8194,
+      "prob_real": 0.8194,
+      "subject": "US_News",
+      "word_count": 592,
+      "tags": [
+        "older_news_or_historical_date",
+        "emphatic_or_sensational_punctuation",
+        "subject:US_News"
+      ],
+      "title": "Iraqi PM Rebuffs U.S. Decree That \u2018Foreign Shia Militias\u2019 Should Leave Country",
+      "snippet": "Iraqi PM Rebuffs U.S. Decree That \u2018Foreign Shia Militias\u2019 Should Leave Country. Ever since ISIS appeared in Iraq in 2014, both the policies and strategies coming out of Washington have ranged from confused to inept, as politicians and Pentagon officials spar over whether or not to cooperate with various Iranian-affiliated Shia militias and People s Mobilization Units (PMF), led by Hash d  al-Shaabi and Badr Organisation.The driving factor behind "
+    },
+    {
+      "rank": 18,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.817,
+      "prob_real": 0.817,
+      "subject": "Government News",
+      "word_count": 550,
+      "tags": [
+        "emphatic_or_sensational_punctuation",
+        "subject:Government News"
+      ],
+      "title": "BREAKING: OBAMA JUST TURNED INTERNET Over To International Body With NO Congressional Approval\u20264 AG\u2019S From These States Are FIGHTING BACK!",
+      "snippet": "BREAKING: OBAMA JUST TURNED INTERNET Over To International Body With NO Congressional Approval\u20264 AG\u2019S From These States Are FIGHTING BACK!. Has Obama sacrificed the freedom of speech we enjoy on the internet, as a way to boost his standing with foreign dictators, as he campaigns to be the next UN Secretary General?  An Obama-appointed federal judge ruled Friday that the transfer of internet domain systems oversight to an international governing b"
+    },
+    {
+      "rank": 19,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.8118,
+      "prob_real": 0.8118,
+      "subject": "politics",
+      "word_count": 450,
+      "tags": [
+        "opinion_or_editorial_style",
+        "social_or_multimedia_reference",
+        "emphatic_or_sensational_punctuation",
+        "subject:politics"
+      ],
+      "title": "KELLOGG\u2019S PULLS ADVERTISING From Breitbart News As Punishment For Conservative News Slant\u2026#BoycottKelloggs",
+      "snippet": "KELLOGG\u2019S PULLS ADVERTISING From Breitbart News As Punishment For Conservative News Slant\u2026#BoycottKelloggs. Kellogg Co. is pulling its ads from the website Breitbart News, the right-wing news organization whose former chairman Steve Bannon was tapped as a top adviser to President-elect Donald Trump.Brands that advertise on Breitbart have drawn flak in recent weeks, with activists saying the website espouses racist and anti-Semitic views. A screen"
+    },
+    {
+      "rank": 20,
+      "actual": "REAL",
+      "predicted": "FAKE",
+      "error_type": "False Negative (Actual REAL -> Pred FAKE)",
+      "confidence": 0.7922,
+      "prob_real": 0.2078,
+      "subject": "worldnews",
+      "word_count": 636,
+      "tags": [
+        "social_or_multimedia_reference",
+        "older_news_or_historical_date",
+        "emphatic_or_sensational_punctuation",
+        "subject:worldnews"
+      ],
+      "title": "A young Chinese rebel feels the pull of family ties",
+      "snippet": "A young Chinese rebel feels the pull of family ties. CHENGDU, China (Reuters) - Her stepfather was dying from pulmonary heart disease in an intensive care unit on the other side of the country and Zheng Yue had to rush to the airport to catch a flight to see him. Zheng was nervous but outwardly calm as she strode through the airport terminal, pulling a carry-on bag and looking for her check-in counter.  The trip was important for her. She said sh"
+    },
+    {
+      "rank": 21,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.7851,
+      "prob_real": 0.7851,
+      "subject": "politics",
+      "word_count": 343,
+      "tags": [
+        "social_or_multimedia_reference",
+        "emphatic_or_sensational_punctuation",
+        "subject:politics"
+      ],
+      "title": "OBAMA UNLEASHES HUNDREDS Of Intelligence Agents To \u201cProtect Elections\u201d From Outside Forces\u2026Hacker known as \u201cGuccifer 2.0\u201d Warns Of Threat \u201cFrom INSIDE The System\u201d",
+      "snippet": "OBAMA UNLEASHES HUNDREDS Of Intelligence Agents To \u201cProtect Elections\u201d From Outside Forces\u2026Hacker known as \u201cGuccifer 2.0\u201d Warns Of Threat \u201cFrom INSIDE The System\u201d. We all know by now that the biggest threat to the integrity of our vote is our very own President, the Democrat Party and their operatives. LOL! Russians are the least of our concerns The U.S. government is gearing up for an unprecedented effort to protect Tuesday s presidential electi"
+    },
+    {
+      "rank": 22,
+      "actual": "REAL",
+      "predicted": "FAKE",
+      "error_type": "False Negative (Actual REAL -> Pred FAKE)",
+      "confidence": 0.7817,
+      "prob_real": 0.2183,
+      "subject": "politicsNews",
+      "word_count": 471,
+      "tags": [
+        "satire_or_parody_cues",
+        "opinion_or_editorial_style",
+        "social_or_multimedia_reference",
+        "emphatic_or_sensational_punctuation",
+        "subject:politicsNews"
+      ],
+      "title": "Trump gets skewered, Clinton finds support at TV's Emmy awards",
+      "snippet": "Trump gets skewered, Clinton finds support at TV's Emmy awards. LOS ANGELES (Reuters) - As the U.S. presidential election draws near, television\u2019s stars didn\u2019t hold back on their opinions at Sunday\u2019s Emmy awards, some taking jabs at Republican nominee Donald Trump while others voiced support for Democratic hopeful Hillary Clinton.  During his opening monologue, Emmy host Jimmy Kimmel called out producer Mark Burnett, the producer of reality serie"
+    },
+    {
+      "rank": 23,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.7798,
+      "prob_real": 0.7798,
+      "subject": "politics",
+      "word_count": 294,
+      "tags": [
+        "opinion_or_editorial_style",
+        "emphatic_or_sensational_punctuation",
+        "subject:politics"
+      ],
+      "title": "BREAKING: OBAMA-APPOINTED JUDGE ORDERS Vote Recount To Begin At Noon On Monday",
+      "snippet": "BREAKING: OBAMA-APPOINTED JUDGE ORDERS Vote Recount To Begin At Noon On Monday. A federal judge has ordered Michigan election officials to begin a massive hand recount of 4.8 million ballots cast in the presidential election at noon Monday.U.S. District Judge Mark Goldsmith issued a ruling just after midnight Monday in favor of Green Party presidential candidate Jill Stein, who sought to let election officials bypass a two-business-day waiting pe"
+    },
+    {
+      "rank": 24,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.7775,
+      "prob_real": 0.7775,
+      "subject": "Government News",
+      "word_count": 172,
+      "tags": [
+        "emphatic_or_sensational_punctuation",
+        "subject:Government News"
+      ],
+      "title": "BREAKING: THE SUPREME COURT RULES AGAINST THE EPA ON POWER PLANT REGULATIONS",
+      "snippet": "BREAKING: THE SUPREME COURT RULES AGAINST THE EPA ON POWER PLANT REGULATIONS. SHOCKER! Great news that the EPA was shot down on their overreaching regulations. Justice Scalia got this one right when he wrote that it s not appropriate to impose billions of dollars of economic costs for little benefit in return.The Supreme Court has ruled against federal regulators  attempt to limit power plant emissions of mercury and other hazardous air pollutant"
+    },
+    {
+      "rank": 25,
+      "actual": "FAKE",
+      "predicted": "REAL",
+      "error_type": "False Positive (Actual FAKE -> Pred REAL)",
+      "confidence": 0.772,
+      "prob_real": 0.772,
+      "subject": "Government News",
+      "word_count": 902,
+      "tags": [
+        "emphatic_or_sensational_punctuation",
+        "subject:Government News"
+      ],
+      "title": "OBAMA MAKES STUNNING 11th Hour Gift Of Massive Uranium Shipment To Iran\u2026As Iran Develops Long-Range Missile Plan",
+      "snippet": "OBAMA MAKES STUNNING 11th Hour Gift Of Massive Uranium Shipment To Iran\u2026As Iran Develops Long-Range Missile Plan. In what amounts to an 11th hour  gift  by the outgoing Obama administration to Tehran s leadership to keep the country, which on Sunday was involved in yet another shooting incident with a US destroyer, content and compliant with Obama s landmark  Nuclear deal , the AP reported that Iran is to receive a huge shipment of natural uraniu"
+    }
+  ]
+}
